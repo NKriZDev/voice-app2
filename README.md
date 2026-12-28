@@ -9,7 +9,7 @@
 [![Stack](https://img.shields.io/badge/Voice-Mediasoup-94a3b8?style=flat-square)](#how-it-fits-together)
 [![Release](https://img.shields.io/github/v/release/NKriZDev/voice-app2?label=download&color=10b981&style=flat-square)](https://github.com/NKriZDev/voice-app2/releases/latest)
 
-[**Download for Windows**](https://github.com/NKriZDev/voice-app2/releases/latest) · [Desktop setup](#desktop-development) · [Backend setup](#backend-setup) · [Android](#android-client)
+[**Download for Windows**](https://github.com/NKriZDev/voice-app2/releases/latest) · [Screenshots](#screenshots) · [Desktop setup](#desktop-development) · [Backend setup](#backend-setup) · [Android](#android-client)
 
 </div>
 
@@ -28,13 +28,15 @@ Green Chat brings an email-code sign-in flow, a channel sidebar, message bubbles
 | ◐ | **Dark and light themes** — emerald accents, rounded panels, and Persian RTL layouts. |
 | ↔ | **Two clients** — a Windows desktop build and a separate Flutter Android implementation. |
 
-<div align="center">
+## Screenshots
 
-![Green Chat desktop login screen](docs/desktop-login.png)
+Captured from the actual desktop renderer. The chat previews use sample accounts and messages supplied by a local demo backend, with system-font fallbacks. They do not show live conversations or an active voice call.
 
-<sub>Actual desktop renderer, with bundled styling and system-font fallbacks.</sub>
-
-</div>
+| Sign-in · dark | Sign-in · light |
+| :---: | :---: |
+| ![Dark sign-in screen](docs/desktop-login.png) | ![Light sign-in screen](docs/desktop-login-light.png) |
+| **Chat and channels · dark** | **Chat and channels · light** |
+| ![Dark chat dashboard with sample messages](docs/desktop-dashboard-dark.png) | ![Light chat dashboard with sample messages](docs/desktop-dashboard-light.png) |
 
 ## Windows download
 
